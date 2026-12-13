@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    
+    <title>Page Title</title>
+    <link rel="stylesheet" href="../css/estilos2.css">
+    <link rel='stylesheet' href='../css/estilos.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">    
+    
+</head>
+<body>
+    <div class="head">
+
+        <div class="logo">
+            <a href="contacto.html" class="btn">GML</a>
+        </div>
+
+        <nav class="navbar">
+            <a href="../index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="noticias.html">Noticias</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+
+    </div>
+    <div class="espacio"></div>
+    
+    
+    <div class="contentservicios2" id="servi">
+         <table class="trabajos">
+        <tr>
+            <th colspan="3"  > ALGUNOS DE NUESTROS TRABAJOS</th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="../img/mantenimiento.jpg" alt="Trabajo 1">
+            </td>
+            <td>
+                <img src="../img/poda.jpg" alt="Trabajo 2">
+            </td>
+            <td>
+                <img src="../img/hari.jpg" alt="Trabajo 3">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Mantenimiento 2026</td>
+            <td>Poda en altura 2026</td>
+            <td>Harizonicas 2026</td>
+        </tr>
+    </table>
+   
+    </div>
+    <div class="form" id="formu">
+        <form action="https://api.web3forms.com/submit" method="POST">
+
+            <input type="hidden" name="access_key" value="cd66ae70-2133-48b2-9760-fda249da7ba5">
+
+            <h2>Solicita tu presupuesto</h2>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="name" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="servicio">Servicio:</label>
+            <select id="servicio" name="servicio">
+                <option value="Mantenimiento">Mantenimiento</option>
+                <option value="Poda">Poda</option>
+                <option value="Retirada de malas hierbas">Retirada de malas hierbas</option>
+            </select>
+
+            <label for="mensaje">Descripción del trabajo:</label>
+            <textarea id="mensaje" name="message" rows="5" required></textarea>
+
+            <button type="submit">Solicitar presupuesto</button>
+
+        </form>
+
+       
+
+
+    </div>
+     <footer class="footer">
+            <p>Todos los derechos reservados &copy; 2026</p>
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        </footer>
+</body>
+</html>

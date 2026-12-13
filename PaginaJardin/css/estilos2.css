@@ -1,0 +1,126 @@
+p{
+color:#000 !important;;
+}
+.contentservicios2 {
+    padding: 20px;
+   
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    height:auto;
+    margin-top: 100px;
+    
+    
+    
+}
+
+.espacio {
+    height: 50px;
+  
+}
+
+
+
+.trabajos{
+
+    width: 1000px;
+    margin: auto;
+    margin-top: 50px;
+
+    border: 2px solid black;
+    border-radius: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    overflow: hidden;
+   
+    table-layout: fixed;
+}
+
+.trabajos th{
+   background-color: green;
+    color: white;
+    padding: 15px;
+}
+
+.trabajos td{
+    
+    padding: 5px ;
+    border: 1px solid black;
+}
+
+.trabajos img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+body {
+    background-color: #3c5d34;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+form{
+    width: 500px;
+    margin: 50px auto;
+    margin-top: 200px;
+    padding: 30px;
+    background-color: #388226;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    color: white;
+}
+
+form h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+form textarea{
+    resize: vertical;
+}
+
+form button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #006400;
+}
+
+.form{
+    background-image: url("../img/noticias.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding: 80px 0
+}
