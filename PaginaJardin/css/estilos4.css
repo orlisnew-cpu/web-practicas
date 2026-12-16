@@ -1,5 +1,5 @@
 .espacio{
-    height: 90px;   
+    height: 50px;   
 }
 
 .contentcontacto2 {
@@ -8,7 +8,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height:1000px;
+    height:1500px;
 
 }
     .tarjeta-contacto{
@@ -28,3 +28,4 @@
     
 
 }
+
