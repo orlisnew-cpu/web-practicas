@@ -1,0 +1,105 @@
+
+/* Encabezado */
+header {
+    background-image: url('images/fondohead.png');
+    background-position: center;
+    background-size: 68%;
+    height: 150px;
+    color: white;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Opciones */
+nav {
+    font-size: 15px;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 14%;
+    text-transform: uppercase;
+}
+
+nav a {
+    padding-right: 50px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #AFCBFF;
+}
+
+/* Articulo */
+html, body {
+    height: 100%;
+    margin: 0px;
+}
+
+body {
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    flex: 1;
+}
+
+/* Formulario */
+form {
+    width: 580px;
+}
+
+td {
+    padding: 6px;
+}
+
+.botones {
+    text-align: center;
+}
+
+textarea {
+    resize: none;
+}
+.check {
+    font-style: italic;
+}
+
+/* Imagen */
+.imagen img {
+    width: 480px;
+    height: 480px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Final */
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    height: 50px;
+    width: 100%;
+    padding-top: 30px;
+}
+
+footer a:hover {
+    color: #AFCBFF;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}

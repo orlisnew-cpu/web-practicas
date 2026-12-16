@@ -1,0 +1,111 @@
+	/*Encabezado*/
+header {
+	background-image: url('images/fondohead.png');
+	background-position: center;
+	background-size: 68%;
+	height: 150px;
+	color: white;
+	text-align: center;
+}
+
+.header h1 {
+    margin: 0px;
+    padding: 0px;
+}
+
+/*Opciones*/
+nav {
+    font-size: 15px;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 14%;
+    text-transform: uppercase;
+}
+
+nav a {
+    padding-right: 50px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #AFCBFF;
+}
+
+/*Articulo*/
+body {
+    background-color: whitesmoke;
+	background-position: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+main {
+    display: flex;
+    padding-bottom: 15px;
+    padding-top: 10px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    max-width: 1400px;
+    margin: 10px auto;
+}
+
+/* Cada cajita */
+.contenedor a {
+    display: block;
+    width: auto;
+    text-decoration: none;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+/* Efecto al pasar el ratón */
+.contenedor a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Imágenes */
+.contenedor a img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Títulos */
+.contenedor a h3 {
+    margin-top: 5px;
+	margin-bottom: 5px;
+	color: black;
+}
+
+/*Final*/
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    height: 50px;
+    width: 100%;
+    padding-top: 30px;
+    bottom: 0;
+    position: flex;
+}
+
+footer a:hover {
+    color: #AFCBFF;
+}
+
+footer a {
+    color: white;
+	text-decoration: none;
+}
