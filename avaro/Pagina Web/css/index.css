@@ -1,0 +1,94 @@
+	/*Encabezado*/
+header {
+	background-image: url('../images/fondohead.png');
+	background-position: center;
+	background-size: 68%;
+	height: 150px;
+	color: white;
+	text-align: center;
+}
+
+.header h1 {
+    margin: 0px;
+    padding: 0px;
+}
+
+/*Opciones*/
+nav {
+    font-size: 15px;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 14%;
+    text-transform: uppercase;
+}
+
+nav a {
+    padding-right: 50px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #AFCBFF;
+}
+
+/*Articulo*/
+body {
+    background-color: whitesmoke;
+	background-position: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+main {
+    display: block;
+    padding: 20px;
+}
+
+.apartado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 10px;
+}
+
+.apartado p {
+    flex: 1;
+    font-size: 17px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.apartado img {
+    width: 15%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Apartados con el orden invertido */
+.inverso {
+    flex-direction: row-reverse;
+}
+
+/*Final*/
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    height: 50px;
+    width: 100%;
+    padding-top: 30px;
+    bottom: 0;
+    position: flex;
+}
+
+footer a:hover {
+    color: #AFCBFF;
+}
+
+footer a {
+    color: white;
+	text-decoration: none;
+}

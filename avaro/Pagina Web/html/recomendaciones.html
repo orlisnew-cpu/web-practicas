@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Astral Sound</title>
+		<link rel="icon" href="../images/icon.png">
+		<link rel="stylesheet" href="../css/recomendaciones.css">
+	</head>
+
+	<body>
+		<header class="header">
+			<h1></h1>
+		</header>
+
+		<nav>
+			<a href="../index.html">Inicio</a>
+			<a href="artists.html">Artistas</a>
+			<a href="albums.html">Álbumes</a>
+			<a href="#">Recomendaciones</a>
+		</nav>
+		
+		<main>
+			<form action="mailto:asrecomendaciones@gmail.com">
+				<fieldset>
+					<legend>Datos personales</legend>
+						<table>
+							<tr>
+								<td>
+									<label>Nombre:</label>
+								</td>
+								<td>
+									<input type="text" placeholder="Nombre" required>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Apellidos:</label>
+								</td>
+								<td>
+									<input type="text" placeholder="Apellidos" required>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Email:</label>
+								</td>
+								<td>
+									<input type="email" required>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Fecha de nacimiento:</label>
+								</td>
+								<td>
+									<input type="date" required>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Sexo:</label>
+								</td>
+								<td>
+									<input type="radio" value="masculino">Masculino
+									<input type="radio" value="femenino">Femenino
+									<input type="radio" value="noContestar">Prefiero No Contestar
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Tipo de Recomendación:</label>
+								</td>
+								<td>
+									<select>
+										<option value="" selected disabled hidden></option>
+										<option value="1">Visual</option>
+										<option value="2">Artista</option>
+										<option value="3">Album</option>
+										<option value="4">Otra Cosa</option>
+									</select>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Observaciones:</label>
+								</td>
+								<td>
+									<textarea rows="4" cols="30" placeholder="Escribe tus comentarios..."></textarea>
+								</td>
+							</tr>
+							<tr>
+								<td class="check" colspan="2">
+									<input type="checkbox" name="condiciones">Desea recibir novedades
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" class="botones">
+									<input type="reset" value="Reiniciar">
+									<input type="submit" value="Enviar">
+								</td>
+							</tr>
+						</table>
+				</fieldset>
+			</form>
+			<div class="imagen">
+				<img src="../images/reco.png" >
+			</div>
+		</main>
+		
+		<footer>
+			<p>Copyright © Desarrollo de página web. Diseñado por <a href="">www.designerlab.com</a></p>
+		</footer>
+	</body>
+</html>
