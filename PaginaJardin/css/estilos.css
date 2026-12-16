@@ -42,6 +42,7 @@ body {
 }
 
 .navbar a {
+	/* hace q un elemento se comporte como un bloque */
     display:block;
     text-decoration: none;
    padding:23px 20px;
@@ -62,6 +63,7 @@ body {
 }
 
 .header {
+	/* es para dar maxima prioridad css*/
     height:100vh   !important;
     background-image: url(../img/fondo.png);
     background-size: cover;
@@ -109,6 +111,7 @@ p {
     margin: 0 10px;
 }
 .content {
+	/*vh es la altura de la ventana del navegador*/
     height: 50vh;
     display: flex;
     flex-direction: column;
@@ -125,6 +128,7 @@ p {
     display: flex;
     justify-content: center;
     align-items: center;
+	/*deja espacios entre elementos de un contenedsor */
     gap: 20px;
 }
 
@@ -167,6 +171,7 @@ p {
 .contentnoticias {
     padding: 30px ;
     background: url(../img/noticias.png);
+	/* hace q la imagen se quede fija mientras scrolleas*/
     background-attachment: fixed;
     background-size: cover;
     text-align: center;

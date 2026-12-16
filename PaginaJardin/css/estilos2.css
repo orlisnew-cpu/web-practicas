@@ -3,12 +3,19 @@ color:#000 !important;;
 }
 .contentservicios2 {
     padding: 20px;
-   
+   /* sirve para  redondear esquinas */
     border-radius: 5px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     margin-bottom: 20px;
     height:auto;
     margin-top: 100px;
+	
+	/*añado gif*/
+	background-image: url("../img/jardinero2.gif");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	 
     
     
     
@@ -22,7 +29,7 @@ color:#000 !important;;
 
 
 .trabajos{
-
+	color:yellow;
     width: 1000px;
     margin: auto;
     margin-top: 50px;
@@ -31,9 +38,11 @@ color:#000 !important;;
     border-radius: 20px;
     border-collapse: separate;
     border-spacing: 0;
-
+/* el overflow oculta lo q sobresale cuando el contenido es mas grande 
+que su contenedor*/
     overflow: hidden;
-   
+   /*controla como el navegador calcula el ancho de las columnas de la
+   tabla*/
     table-layout: fixed;
 }
 
@@ -120,6 +129,7 @@ form button:hover{
     background-image: url("../img/noticias.png");
     background-size: cover;
     background-position: center;
+	/* hace q la imagen se quede fija mientras scrolleas*/
     background-attachment: fixed;
 
     padding: 80px 0

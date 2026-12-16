@@ -42,6 +42,7 @@ h1{
     text-transform: uppercase;
     letter-spacing: 2px;
     text-align: center;
+	/* Sombra del texto*/
     text-shadow: 4px 4px 8px black;
 }
 
